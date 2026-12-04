@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>신종현 | 소프트웨어 개발자 포트폴리오</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 상단 헤더 및 내비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">Jonghyun.Dev</a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="메뉴 열기">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="#about">소개</a></li>
+          <li><a href="#skills">기술 스택</a></li>
+          <li><a href="#projects">프로젝트</a></li>
+          <li><a href="#contact">연락하기</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" aria-label="테마 전환">🌙 다크모드</button>
+    </div>
+  </header>
+
+  <!-- 메인 콘텐츠 -->
+  <main>
+    <!-- 히어로 섹션 -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-content">
+        <p class="badge">Software Engineering Portfolio</p>
+        <h1>안녕하세요, 문제를 코드로 해결하는<br />개발자 <span>신종현</span>입니다.</h1>
+        <p class="hero-desc">
+          탄탄한 CS 기초와 사용자 중심의 웹 인터페이스를 결합해 실용적인 서비스를 만듭니다.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">프로젝트 보기</a>
+          <a href="#contact" class="btn secondary">협업 문의</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 소개 섹션 -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <article class="card">
+            <h3>학력 및 전공</h3>
+            <p>한신대학교 소프트웨어학과 재학 중이며 자료구조, 운영체제, 데이터베이스, 웹 프로그래밍 등 핵심 전공 역량을 쌓고 있습니다.</p>
+          </article>
+          <article class="card">
+            <h3>개발 철학</h3>
+            <p>단순히 동작하는 코드에 그치지 않고, 직관적인 UI/UX와 유지보수하기 좋은 깔끔한 구조를 지향합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 기술 스택 섹션 -->
+    <section id="skills" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title">Tech Stack</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5 (Semantic Web)</li>
+              <li>CSS3 (Flexbox, Grid, Responsive)</li>
+              <li>JavaScript (ES6+, DOM 제어)</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Backend & DB</h3>
+            <ul>
+              <li>Java & JDBC 연동</li>
+              <li>MySQL & 데이터베이스 설계</li>
+              <li>Python 알고리즘 구현</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Tools & Deploy</h3>
+            <ul>
+              <li>Git & GitHub 버전 관리</li>
+              <li>GitHub Pages 정적 웹 배포</li>
+              <li>VS Code 개발 환경</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 프로젝트 섹션 (JS 필터링 기능 포함) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="filter-buttons" role="group" aria-label="프로젝트 카테고리 필터">
+          <button class="filter-btn active" data-filter="all">전체</button>
+          <button class="filter-btn" data-filter="web">웹 개발</button>
+          <button class="filter-btn" data-filter="system">시스템/알고리즘</button>
+          <button class="filter-btn" data-filter="app">애플리케이션</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <span class="tag">Web</span>
+            <h3>개인 포트폴리오 웹사이트</h3>
+            <p>시맨틱 HTML5, 반응형 CSS Grid, 바닐라 JavaScript를 활용해 제작 및 GitHub Pages로 배포한 개인 브랜드 사이트입니다.</p>
+          </article>
+
+          <article class="project-card" data-category="system">
+            <span class="tag">OS / Python</span>
+            <h3>페이지 교체 알고리즘 시뮬레이터</h3>
+            <p>FIFO, LRU, OPT, Clock 알고리즘의 페이지 적중률(Hit Rate)과 부재율(Fault Rate)을 비교 분석하는 Python 시뮬레이션 프로그램입니다.</p>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <span class="tag">Java GUI</span>
+            <h3>회원 인증 및 키오스크 주문 시스템</h3>
+            <p>Java Swing과 데이터베이스 연동을 통해 로그인/회원가입 및 장바구니 주문 기능을 구현한 데스크톱 애플리케이션입니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 연락처 섹션 (JS 폼 검증 포함) -->
+    <section id="contact" class="section bg-alt">
+      <div class="container contact-wrap">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-desc">프로젝트 협업이나 궁금한 점이 있다면 아래 폼으로 메시지를 남겨주세요.</p>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="sender-name">이름</label>
+            <input type="text" id="sender-name" name="name" placeholder="홍길동" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-email">이메일</label>
+            <input type="email" id="sender-email" name="email" placeholder="example@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">메시지</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="문의 내용을 입력하세요." required></textarea>
+          </div>
+          <button type="submit" class="btn primary full-width">메시지 보내기</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 신종현 (Jonghyun Shin). All rights reserved.</p>
+      <a href="https://github.com/sjh041111-byte" target="_blank" rel="noopener noreferrer">GitHub 방문하기</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
